@@ -1,7 +1,13 @@
-.anchor
-.DS_Store
-target
-**/*.rs.bk
-node_modules
-test-ledger
-.yarn
+# Rust/Cargo files
+/target
+.cargo/
+.rustup/
+
+# IDE and editor files
+.vscode/
+.idea/
+.cursor/
+.vscode-server/
+
+# Solana binary
+solana-release-x86_64-unknown-linux-gnu.tar.bz2

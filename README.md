@@ -301,34 +301,6 @@ solana config set --url mainnet-beta
 anchor deploy --provider.cluster mainnet
 ```
 
-## Front-end animation snippet
-
-Rialo's product team uses the `GlareHover` micro-interaction from Reactbits to animate logo cards inside customer-facing dashboards. To scaffold the same effect in a React (shadcn/ui) workspace, run:
-
-```bash
-npx shadcn@latest add https://reactbits.dev/r/GlareHover-JS-CSS
-```
-
-Reference the generated component within your marketing or onboarding page and point the `img` source at `assets/rialo-logo.png/Rialo.jpeg` to mirror the README banner.
-
-Example usage after running the command:
-
-```tsx
-import { GlareCard } from "@/components/glare-hover";
-
-export function RialoGlareLogo() {
-  return (
-    <GlareCard className="max-w-xs">
-      <img
-        src="/assets/rialo-logo.png/Rialo.jpeg"
-        alt="Rialo logo"
-        className="w-full rounded-xl"
-      />
-    </GlareCard>
-  );
-}
-```
-
 ## Security Considerations
 
 - **Authority Management**: Only authorized accounts can perform operations
